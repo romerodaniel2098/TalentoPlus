@@ -1,0 +1,15 @@
+/home/dani/Escritorio/TalentoPlus/TalentoPlus.Application/bin/Debug/net9.0/TalentoPlus.Application.deps.json
+/home/dani/Escritorio/TalentoPlus/TalentoPlus.Application/bin/Debug/net9.0/TalentoPlus.Application.dll
+/home/dani/Escritorio/TalentoPlus/TalentoPlus.Application/bin/Debug/net9.0/TalentoPlus.Application.pdb
+/home/dani/Escritorio/TalentoPlus/TalentoPlus.Application/bin/Debug/net9.0/TalentoPlus.Domain.dll
+/home/dani/Escritorio/TalentoPlus/TalentoPlus.Application/bin/Debug/net9.0/TalentoPlus.Domain.pdb
+/home/dani/Escritorio/TalentoPlus/TalentoPlus.Application/obj/Debug/net9.0/TalentoPlus.Application.csproj.AssemblyReference.cache
+/home/dani/Escritorio/TalentoPlus/TalentoPlus.Application/obj/Debug/net9.0/TalentoPlus.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/dani/Escritorio/TalentoPlus/TalentoPlus.Application/obj/Debug/net9.0/TalentoPlus.Application.AssemblyInfoInputs.cache
+/home/dani/Escritorio/TalentoPlus/TalentoPlus.Application/obj/Debug/net9.0/TalentoPlus.Application.AssemblyInfo.cs
+/home/dani/Escritorio/TalentoPlus/TalentoPlus.Application/obj/Debug/net9.0/TalentoPlus.Application.csproj.CoreCompileInputs.cache
+/home/dani/Escritorio/TalentoPlus/TalentoPlus.Application/obj/Debug/net9.0/TalentoP.38EA1AF7.Up2Date
+/home/dani/Escritorio/TalentoPlus/TalentoPlus.Application/obj/Debug/net9.0/TalentoPlus.Application.dll
+/home/dani/Escritorio/TalentoPlus/TalentoPlus.Application/obj/Debug/net9.0/refint/TalentoPlus.Application.dll
+/home/dani/Escritorio/TalentoPlus/TalentoPlus.Application/obj/Debug/net9.0/TalentoPlus.Application.pdb
+/home/dani/Escritorio/TalentoPlus/TalentoPlus.Application/obj/Debug/net9.0/ref/TalentoPlus.Application.dll
